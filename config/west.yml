@@ -31,7 +31,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: 4de313367288aad5aeaa1243890e40dc813f7008 # main (2026-11-16)
+      revision: 603bc3c75759ae59ead26d7e772f91157833a2e8 # main (2026-12-21)
       import: app/west.yml
 
     # ZMK modules
@@ -89,7 +89,7 @@ manifest:
       revision: 4952e1328529ee549d412b498ea71c54f30aa3b1
       path: modules/crypto/mbedtls
       groups: [crypto]
-    - name: nanopb
+    - name: nanopb # via zephyr (submanifests/optional.yaml)
       url: https://github.com/zephyrproject-rtos/nanopb
       revision: 7307ce399b81ddcb3c3a5dc862c52d4754328d38
       path: modules/lib/nanopb
